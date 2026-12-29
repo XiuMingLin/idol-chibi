@@ -1,0 +1,4 @@
+interface:
+  display_name: "地偶 Q 版贴纸"
+  short_description: "把真人照画成星光大眼的地偶贴纸，统一多人画风，生成半身像和探头表情"
+  default_prompt: "用 $idol-chibi 把我上传的照片画成同款 Q 版半身贴纸，保留发型、配饰和服装，导出透明 PNG。"
